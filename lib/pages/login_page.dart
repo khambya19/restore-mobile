@@ -101,7 +101,11 @@ class _LoginPageState extends State<LoginPage> {
           ],
         ),
         const SizedBox(height: 8),
-        LinkRow(prompt: 'New to ReStore?', link: 'Create an account', onTap: _signup),
+        LinkRow(
+          prompt: 'New to ReStore?',
+          link: 'Create an account',
+          onTap: _signup,
+        ),
       ],
     );
   }

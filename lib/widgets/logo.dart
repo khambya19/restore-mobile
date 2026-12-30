@@ -37,7 +37,11 @@ class Logo extends StatelessWidget {
         SizedBox(width: size / 5),
         Text(
           'ReStore',
-          style: TextStyle(color: main, fontSize: size * .58, fontWeight: FontWeight.w700),
+          style: TextStyle(
+            color: main,
+            fontSize: size * .58,
+            fontWeight: FontWeight.w700,
+          ),
         ),
       ],
     );

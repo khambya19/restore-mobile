@@ -19,7 +19,10 @@ class AppChip extends StatelessWidget {
       ),
       child: Text(
         label,
-        style: TextStyle(fontSize: 14, color: isSelected ? Colors.white : kText),
+        style: TextStyle(
+          fontSize: 14,
+          color: isSelected ? Colors.white : kText,
+        ),
       ),
     );
   }

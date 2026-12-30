@@ -15,9 +15,21 @@ class _OnboardingPageState extends State<OnboardingPage> {
   int _page = 0;
 
   static const _items = [
-    (Icons.phone_iphone, 'Buy electronics', 'Find used phones, laptops and more across Nepal.'),
-    (Icons.sell_outlined, 'Sell in minutes', 'Add a photo, set your price, and you\'re listed.'),
-    (Icons.verified_user_outlined, 'Deal safely', 'Chat with real people and meet nearby.'),
+    (
+      Icons.phone_iphone,
+      'Buy electronics',
+      'Find used phones, laptops and more across Nepal.',
+    ),
+    (
+      Icons.sell_outlined,
+      'Sell in minutes',
+      'Add a photo, set your price, and you\'re listed.',
+    ),
+    (
+      Icons.verified_user_outlined,
+      'Deal safely',
+      'Chat with real people and meet nearby.',
+    ),
   ];
 
   bool get _last => _page == _items.length - 1;
@@ -26,7 +38,10 @@ class _OnboardingPageState extends State<OnboardingPage> {
 
   void _next() => _last
       ? _openLogin()
-      : _controller.nextPage(duration: const Duration(milliseconds: 300), curve: Curves.easeOut);
+      : _controller.nextPage(
+          duration: const Duration(milliseconds: 300),
+          curve: Curves.easeOut,
+        );
 
   @override
   void dispose() {
@@ -46,7 +61,10 @@ class _OnboardingPageState extends State<OnboardingPage> {
           if (!_last)
             Padding(
               padding: const EdgeInsets.only(right: 12),
-              child: TextButton(onPressed: _openLogin, child: const Text('Skip')),
+              child: TextButton(
+                onPressed: _openLogin,
+                child: const Text('Skip'),
+              ),
             ),
         ],
       ),
@@ -59,7 +77,8 @@ class _OnboardingPageState extends State<OnboardingPage> {
                 controller: _controller,
                 onPageChanged: (i) => setState(() => _page = i),
                 children: [
-                  for (final (icon, title, text) in _items) _slide(icon, title, text),
+                  for (final (icon, title, text) in _items)
+                    _slide(icon, title, text),
                 ],
               ),
             ),
@@ -80,7 +99,10 @@ class _OnboardingPageState extends State<OnboardingPage> {
               ],
             ),
             const SizedBox(height: 24),
-            ElevatedButton(onPressed: _next, child: Text(_last ? 'Get started' : 'Next')),
+            ElevatedButton(
+              onPressed: _next,
+              child: Text(_last ? 'Get started' : 'Next'),
+            ),
           ],
         ),
       ),

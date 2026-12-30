@@ -100,7 +100,11 @@ class ProductInfo extends StatelessWidget {
       children: [
         Text(
           product.price,
-          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: kText),
+          style: const TextStyle(
+            fontSize: 16,
+            fontWeight: FontWeight.w700,
+            color: kText,
+          ),
         ),
         Text(
           product.name,
@@ -109,7 +113,10 @@ class ProductInfo extends StatelessWidget {
           style: const TextStyle(fontSize: 14, color: kText),
         ),
         const SizedBox(height: 2),
-        Text(product.location, style: const TextStyle(fontSize: 12, color: kGrey)),
+        Text(
+          product.location,
+          style: const TextStyle(fontSize: 12, color: kGrey),
+        ),
       ],
     );
   }

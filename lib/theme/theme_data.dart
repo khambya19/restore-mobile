@@ -9,17 +9,37 @@ const kGrey = Color(0xFF6B7280);
 const kBorder = Color(0xFFD9DEE3);
 const kBadge = Color(0xFFC93A32);
 
-const kTitleStyle = TextStyle(fontSize: 28, fontWeight: FontWeight.w700, color: kText);
+const kTitleStyle = TextStyle(
+  fontSize: 28,
+  fontWeight: FontWeight.w700,
+  color: kText,
+);
 
-const kHeaderStyle = TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: Colors.white);
+const kHeaderStyle = TextStyle(
+  fontSize: 24,
+  fontWeight: FontWeight.w700,
+  color: Colors.white,
+);
 
 const kSubtitleStyle = TextStyle(fontSize: 16, color: kGrey, height: 1.5);
 
-const kSectionStyle = TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: kText);
+const kSectionStyle = TextStyle(
+  fontSize: 18,
+  fontWeight: FontWeight.w700,
+  color: kText,
+);
 
-const kGreenStyle = TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: kPrimary);
+const kGreenStyle = TextStyle(
+  fontSize: 14,
+  fontWeight: FontWeight.w700,
+  color: kPrimary,
+);
 
-const kButtonStyle = TextStyle(fontFamily: 'OpenSans', fontSize: 17, fontWeight: FontWeight.w700);
+const kButtonStyle = TextStyle(
+  fontFamily: 'OpenSans',
+  fontSize: 17,
+  fontWeight: FontWeight.w700,
+);
 
 const kShadow = [
   BoxShadow(color: Color(0x14111827), blurRadius: 12, offset: Offset(0, 4)),
@@ -31,13 +51,15 @@ final kCardDecoration = BoxDecoration(
   border: Border.all(color: kBorder),
 );
 
-final _buttonShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(16));
+final _buttonShape = RoundedRectangleBorder(
+  borderRadius: BorderRadius.circular(16),
+);
 const _buttonSize = Size.fromHeight(56);
 
 OutlineInputBorder _border(Color color) => OutlineInputBorder(
-      borderRadius: BorderRadius.circular(14),
-      borderSide: BorderSide(color: color),
-    );
+  borderRadius: BorderRadius.circular(14),
+  borderSide: BorderSide(color: color),
+);
 
 final appTheme = ThemeData(
   fontFamily: 'OpenSans',
@@ -51,7 +73,10 @@ final appTheme = ThemeData(
   ),
   scaffoldBackgroundColor: kBackground,
   dividerTheme: const DividerThemeData(color: kBorder),
-  badgeTheme: const BadgeThemeData(backgroundColor: kBadge, textColor: Colors.white),
+  badgeTheme: const BadgeThemeData(
+    backgroundColor: kBadge,
+    textColor: Colors.white,
+  ),
   snackBarTheme: const SnackBarThemeData(behavior: SnackBarBehavior.floating),
   appBarTheme: const AppBarTheme(
     backgroundColor: Colors.white,

@@ -32,7 +32,11 @@ class MessagesPage extends StatelessWidget {
             backgroundColor: kMint,
             child: Text(
               message.name[0],
-              style: const TextStyle(color: kPrimary, fontSize: 18, fontWeight: FontWeight.w700),
+              style: const TextStyle(
+                color: kPrimary,
+                fontSize: 18,
+                fontWeight: FontWeight.w700,
+              ),
             ),
           ),
           const SizedBox(width: 12),
@@ -42,14 +46,21 @@ class MessagesPage extends StatelessWidget {
               children: [
                 Text(
                   message.name,
-                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: kText),
+                  style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                    color: kText,
+                  ),
                 ),
                 const SizedBox(height: 2),
                 Text(
                   message.text,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
-                  style: TextStyle(color: message.unread ? kText : kGrey, fontWeight: weight),
+                  style: TextStyle(
+                    color: message.unread ? kText : kGrey,
+                    fontWeight: weight,
+                  ),
                 ),
               ],
             ),
@@ -58,7 +69,10 @@ class MessagesPage extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              Text(message.time, style: const TextStyle(fontSize: 12, color: kGrey)),
+              Text(
+                message.time,
+                style: const TextStyle(fontSize: 12, color: kGrey),
+              ),
               const SizedBox(height: 8),
               Badge(isLabelVisible: message.unread, smallSize: 10),
             ],

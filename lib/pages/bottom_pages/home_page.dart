@@ -22,7 +22,10 @@ class HomePage extends StatelessWidget {
         actions: const [
           Icon(Icons.favorite_border, size: 26),
           SizedBox(width: 18),
-          Badge(label: Text('3'), child: Icon(Icons.notifications_none, size: 26)),
+          Badge(
+            label: Text('3'),
+            child: Icon(Icons.notifications_none, size: 26),
+          ),
           SizedBox(width: 20),
         ],
       ),
@@ -36,7 +39,9 @@ class HomePage extends StatelessWidget {
           const SizedBox(height: 8),
           Row(
             children: [
-              const Expanded(child: Text("Today's picks", style: kSectionStyle)),
+              const Expanded(
+                child: Text("Today's picks", style: kSectionStyle),
+              ),
               TextButton(
                 style: TextButton.styleFrom(
                   padding: EdgeInsets.zero,
@@ -58,15 +63,15 @@ class HomePage extends StatelessWidget {
     return Container(
       height: 38,
       padding: const EdgeInsets.symmetric(horizontal: 16),
-      decoration: BoxDecoration(color: kMint, borderRadius: BorderRadius.circular(19)),
+      decoration: BoxDecoration(
+        color: kMint,
+        borderRadius: BorderRadius.circular(19),
+      ),
       child: const Row(
         children: [
           Icon(Icons.location_on_outlined, size: 18, color: kPrimary),
           SizedBox(width: 6),
-          Text(
-            'Birgunj, Parsa · 25 km',
-            style: kGreenStyle,
-          ),
+          Text('Birgunj, Parsa · 25 km', style: kGreenStyle),
           SizedBox(width: 6),
           Icon(Icons.keyboard_arrow_down, size: 18, color: kPrimary),
         ],
@@ -80,7 +85,8 @@ class HomePage extends StatelessWidget {
       child: Row(
         spacing: 8,
         children: [
-          for (final name in categories) AppChip(name, isSelected: name == 'All'),
+          for (final name in categories)
+            AppChip(name, isSelected: name == 'All'),
         ],
       ),
     );

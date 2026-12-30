@@ -62,26 +62,20 @@ class _BrowsePageState extends State<BrowsePage> {
       children: [
         GestureDetector(
           onTap: _openFilters,
-          child: _pill(
-            kPrimary,
-            const [
-              Icon(Icons.tune, size: 18, color: kPrimary),
-              SizedBox(width: 6),
-              Text('Filters', style: TextStyle(fontSize: 13, color: kPrimary)),
-              SizedBox(width: 6),
-              Badge(backgroundColor: kPrimary, label: Text('3')),
-            ],
-          ),
+          child: _pill(kPrimary, const [
+            Icon(Icons.tune, size: 18, color: kPrimary),
+            SizedBox(width: 6),
+            Text('Filters', style: TextStyle(fontSize: 13, color: kPrimary)),
+            SizedBox(width: 6),
+            Badge(backgroundColor: kPrimary, label: Text('3')),
+          ]),
         ),
         const SizedBox(width: 8),
-        _pill(
-          kBorder,
-          const [
-            Text('Sort: Newest', style: TextStyle(fontSize: 13, color: kText)),
-            SizedBox(width: 4),
-            Icon(Icons.keyboard_arrow_down, size: 18, color: kText),
-          ],
-        ),
+        _pill(kBorder, const [
+          Text('Sort: Newest', style: TextStyle(fontSize: 13, color: kText)),
+          SizedBox(width: 4),
+          Icon(Icons.keyboard_arrow_down, size: 18, color: kText),
+        ]),
         const Spacer(),
         _viewIcon(Icons.grid_view, 'Card view', true),
         const SizedBox(width: 10),
@@ -97,7 +91,11 @@ class _BrowsePageState extends State<BrowsePage> {
         onTap: () => setState(() => _isGrid = isGrid),
         child: SizedBox(
           height: 38,
-          child: Icon(icon, size: 22, color: _isGrid == isGrid ? kPrimary : kGrey),
+          child: Icon(
+            icon,
+            size: 22,
+            color: _isGrid == isGrid ? kPrimary : kGrey,
+          ),
         ),
       ),
     );

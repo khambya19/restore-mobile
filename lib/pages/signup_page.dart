@@ -118,9 +118,7 @@ class _SignupPageState extends State<SignupPage> {
           password: true,
           validator: requiredField(
             'Confirm password',
-            (v) => v != _password.text.trim()
-                ? 'Passwords do not match'
-                : null,
+            (v) => v != _password.text.trim() ? 'Passwords do not match' : null,
           ),
         ),
         Row(
@@ -144,10 +142,7 @@ class _SignupPageState extends State<SignupPage> {
           ],
         ),
         const SizedBox(height: 20),
-        ElevatedButton(
-          onPressed: _create,
-          child: const Text('Create account'),
-        ),
+        ElevatedButton(onPressed: _create, child: const Text('Create account')),
         const SizedBox(height: 8),
         LinkRow(
           prompt: 'Already have an account?',

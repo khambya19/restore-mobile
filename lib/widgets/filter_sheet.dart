@@ -5,8 +5,19 @@ import '../theme/theme_data.dart';
 import 'app_chip.dart';
 
 const _conditions = ['Like New', 'Good', 'Fair', 'Needs Repair'];
-const _distances = ['5 km', '10 km', '25 km', '50 km', '100 km', 'Anywhere in Nepal'];
-const _labelStyle = TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: kText);
+const _distances = [
+  '5 km',
+  '10 km',
+  '25 km',
+  '50 km',
+  '100 km',
+  'Anywhere in Nepal',
+];
+const _labelStyle = TextStyle(
+  fontSize: 14,
+  fontWeight: FontWeight.w700,
+  color: kText,
+);
 
 class FilterSheet extends StatelessWidget {
   const FilterSheet({super.key});
@@ -112,7 +123,9 @@ class FilterSheet extends StatelessWidget {
       decoration: kCardDecoration,
       child: Row(
         children: [
-          Expanded(child: Text(label, style: const TextStyle(color: kGrey))),
+          Expanded(
+            child: Text(label, style: const TextStyle(color: kGrey)),
+          ),
           Text(price, style: _labelStyle),
         ],
       ),

@@ -24,7 +24,9 @@ class AuthLayout extends StatelessWidget {
               height: 250 + MediaQuery.paddingOf(context).top,
               decoration: const BoxDecoration(
                 color: kPrimary,
-                borderRadius: BorderRadius.vertical(bottom: Radius.circular(36)),
+                borderRadius: BorderRadius.vertical(
+                  bottom: Radius.circular(36),
+                ),
               ),
             ),
             SafeArea(

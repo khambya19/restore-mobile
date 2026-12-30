@@ -3,7 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../theme/theme_data.dart';
 
 class LinkRow extends StatelessWidget {
-  const LinkRow({super.key, required this.prompt, required this.link, required this.onTap});
+  const LinkRow({
+    super.key,
+    required this.prompt,
+    required this.link,
+    required this.onTap,
+  });
 
   final String prompt;
   final String link;

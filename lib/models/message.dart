@@ -13,8 +13,26 @@ class Message {
 }
 
 const messages = [
-  Message(name: 'Sita Gupta', text: 'Is the iPhone 13 still available?', time: '10:24', unread: true),
-  Message(name: 'Ramesh Sah', text: 'Can we meet near Ghantaghar tomorrow?', time: '09:10', unread: true),
-  Message(name: 'Anil Shrestha', text: 'Okay, Rs 24,000 is fine.', time: 'Yesterday'),
-  Message(name: 'Pooja Thapa', text: 'Thank you, the laptop works well!', time: 'Sunday'),
+  Message(
+    name: 'Sita Gupta',
+    text: 'Is the iPhone 13 still available?',
+    time: '10:24',
+    unread: true,
+  ),
+  Message(
+    name: 'Ramesh Sah',
+    text: 'Can we meet near Ghantaghar tomorrow?',
+    time: '09:10',
+    unread: true,
+  ),
+  Message(
+    name: 'Anil Shrestha',
+    text: 'Okay, Rs 24,000 is fine.',
+    time: 'Yesterday',
+  ),
+  Message(
+    name: 'Pooja Thapa',
+    text: 'Thank you, the laptop works well!',
+    time: 'Sunday',
+  ),
 ];
